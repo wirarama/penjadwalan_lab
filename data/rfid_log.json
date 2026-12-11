@@ -1,0 +1,26 @@
+[
+    {
+        "waktu_scan": "2026-12-11 14:23:32",
+        "dataset": "data_level1",
+        "rfid": "1487600550",
+        "tanggal": "2026-12-11",
+        "jam": "14:23",
+        "hari": "Jumat",
+        "slot": 8,
+        "objek": null,
+        "diizinkan": false,
+        "alasan": "RFID tidak terdaftar pada peralatan maupun inventaris ruang dataset ini."
+    },
+    {
+        "waktu_scan": "2026-12-11 14:23:27",
+        "dataset": "data_level1",
+        "rfid": "0578063825",
+        "tanggal": "2026-12-11",
+        "jam": "14:23",
+        "hari": "Jumat",
+        "slot": 8,
+        "objek": null,
+        "diizinkan": false,
+        "alasan": "RFID tidak terdaftar pada peralatan maupun inventaris ruang dataset ini."
+    }
+]
