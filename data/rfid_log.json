@@ -1,5 +1,29 @@
 [
     {
+        "waktu_scan": "2026-12-11 14:32:51",
+        "dataset": "data_level1",
+        "rfid": "0580551873",
+        "tanggal": "2026-12-11",
+        "jam": "14:32",
+        "hari": "Jumat",
+        "slot": 8,
+        "objek": "Alat-08",
+        "diizinkan": false,
+        "alasan": "Tidak ada sesi yang memakai Alat-08 pada Jumat slot 8."
+    },
+    {
+        "waktu_scan": "2026-12-11 14:32:50",
+        "dataset": "data_level1",
+        "rfid": "0580551873",
+        "tanggal": "2026-12-11",
+        "jam": "14:32",
+        "hari": "Jumat",
+        "slot": 8,
+        "objek": "Alat-08",
+        "diizinkan": false,
+        "alasan": "Tidak ada sesi yang memakai Alat-08 pada Jumat slot 8."
+    },
+    {
         "waktu_scan": "2026-12-11 14:23:32",
         "dataset": "data_level1",
         "rfid": "1487600550",
